@@ -1,0 +1,17 @@
+{
+  "versionCode": 5,
+  "versionName": "1.4",
+  "file": "Durra-Map-1.4.apk",
+  "sha256": "e88ffa248a908c8debbc3faffae4a13e7a937ae3b5c4099bbc4f5c25e7569f6d",
+  "size": 1882305,
+  "notes_ar": [
+    "التطبيق صار يتحدث بنفسه: لما ينزل تحديث تطلعلك رسالة «حدّث الآن»",
+    "خريطة كربلاء كاملة والتوجيه من أي مكان بالمدينة",
+    "ملاحة مثل Waze وواجهة أبسط وأكبر"
+  ],
+  "notes_en": [
+    "The app now updates itself: you'll see “Update now” when an update is out",
+    "The whole Karbala map and navigation from anywhere in the city",
+    "Waze-style navigation and a simpler, bigger interface"
+  ]
+}

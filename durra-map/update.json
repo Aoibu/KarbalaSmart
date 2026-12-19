@@ -1,23 +1,19 @@
 {
- "versionCode": 6,
- "versionName": "1.5",
- "file": "Durra-Map-1.5.apk",
- "sha256": "14bba9b420ced1eb032821bad62e069922d5006414735ca5181929733627950a",
- "size": 1915142,
+ "versionCode": 7,
+ "versionName": "1.6",
+ "file": "Durra-Map-1.6.apk",
+ "sha256": "37775eab5b33520112feb8ff56cc373a0286c47d40ecd0434e815c3ad063ebe1",
+ "size": 1915134,
  "notes_ar": [
-  "خرائط كل محافظات العراق، وتنزيل أسرع بكثير (كربلاء 2.5 ميغا)",
-  "تنبيه للمطبات والكاميرات والسيطرات على طريقك",
-  "بلاغات السواق مثل ويز: بلّغ عن حفرة أو حادث أو سيطرة والكل يشوفها",
-  "عداد سرعة جديد مع «بيب بيب» قصير وحلقة حمراء إذا تجاوزت الحد",
-  "افتح الموقع المرسل بالواتساب أو من خرائط Google بالتطبيق مباشرة",
-  "توفير البطارية تلقائياً تحت 20٪، واختيار لون التطبيق"
+  "الخريطة أصبحت سلسة جداً عند التصغير والتحريك، حتى مع خرائط العراق كاملة",
+  "إصلاح خطأ فتح الخريطة عند تنزيل جميع المحافظات، مع استهلاك أقل للذاكرة",
+  "خريطة أنظف عند التصغير: الأنهار والطرق الرئيسية وأسماء المدن",
+  "جميع نصوص التطبيق باللغة العربية الفصحى"
  ],
  "notes_en": [
-  "Maps for all Iraqi governorates, much faster downloads (Karbala 2.5 MB)",
-  "Alerts for speed bumps, cameras and checkpoints on your route",
-  "Waze-style driver reports: potholes, accidents, checkpoints — shared with everyone",
-  "New speedometer with a short beep and a red ring when over the limit",
-  "Open locations shared on WhatsApp or Google Maps directly in the app",
-  "Auto battery saver below 20%, and app color choice"
+  "The map is now very smooth when zooming and panning, even with all of Iraq",
+  "Fixed the map error after downloading all governorates, with lower memory use",
+  "Cleaner far-zoom map: rivers, main roads and city names",
+  "All Arabic text is now in Modern Standard Arabic"
  ]
 }

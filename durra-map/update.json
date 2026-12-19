@@ -1,17 +1,23 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "file": "Durra-Map-1.4.apk",
-  "sha256": "e88ffa248a908c8debbc3faffae4a13e7a937ae3b5c4099bbc4f5c25e7569f6d",
-  "size": 1882305,
-  "notes_ar": [
-    "التطبيق صار يتحدث بنفسه: لما ينزل تحديث تطلعلك رسالة «حدّث الآن»",
-    "خريطة كربلاء كاملة والتوجيه من أي مكان بالمدينة",
-    "ملاحة مثل Waze وواجهة أبسط وأكبر"
-  ],
-  "notes_en": [
-    "The app now updates itself: you'll see “Update now” when an update is out",
-    "The whole Karbala map and navigation from anywhere in the city",
-    "Waze-style navigation and a simpler, bigger interface"
-  ]
+ "versionCode": 6,
+ "versionName": "1.5",
+ "file": "Durra-Map-1.5.apk",
+ "sha256": "d75aaa6145451d6306b6d831a377fe53c3f38ecda594522b85713c8474ede5a0",
+ "size": 1915136,
+ "notes_ar": [
+  "خرائط كل محافظات العراق، وتنزيل أسرع بكثير (كربلاء 2.5 ميغا)",
+  "تنبيه للمطبات والكاميرات والسيطرات على طريقك",
+  "بلاغات السواق مثل ويز: بلّغ عن حفرة أو حادث أو سيطرة والكل يشوفها",
+  "عداد سرعة جديد مع «بيب بيب» قصير وحلقة حمراء إذا تجاوزت الحد",
+  "افتح الموقع المرسل بالواتساب أو من خرائط Google بالتطبيق مباشرة",
+  "توفير البطارية تلقائياً تحت 20٪، واختيار لون التطبيق"
+ ],
+ "notes_en": [
+  "Maps for all Iraqi governorates, much faster downloads (Karbala 2.5 MB)",
+  "Alerts for speed bumps, cameras and checkpoints on your route",
+  "Waze-style driver reports: potholes, accidents, checkpoints — shared with everyone",
+  "New speedometer with a short beep and a red ring when over the limit",
+  "Open locations shared on WhatsApp or Google Maps directly in the app",
+  "Auto battery saver below 20%, and app color choice"
+ ]
 }

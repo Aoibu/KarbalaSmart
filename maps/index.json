@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-18",
+ "govs": [
+  {
+   "ar": "ذي قار",
+   "code": "DQ",
+   "file": "DQ.bin.gz",
+   "size": 3155095,
+   "sha256": "6b383852a6656ccbfe1361eedebfb365e94b75914a437b08357595adc466fe46",
+   "en": "Dhi Qar",
+   "roads": 20743,
+   "lon": 46.2536,
+   "lat": 31.2669
+  },
+  {
+   "ar": "القادسية",
+   "code": "QA",
+   "file": "QA.bin.gz",
+   "size": 1506565,
+   "sha256": "7d8d4e629d5a425d9af72af254ecc0be55956f067aacb041efe737908891dec8",
+   "en": "Qadisiyah",
+   "roads": 11777,
+   "lon": 45.1591,
+   "lat": 31.8578
+  },
+  {
+   "ar": "كربلاء",
+   "code": "KA",
+   "file": "KA.bin.gz",
+   "size": 2577224,
+   "sha256": "72a67bd8294c21c248c47c2b494b455c3d5e6e21a19d4647d4915318805fb7e8",
+   "en": "Karbala",
+   "roads": 23124,
+   "lon": 43.8297,
+   "lat": 32.4904
+  },
+  {
+   "ar": "بابل",
+   "code": "BB",
+   "file": "BB.bin.gz",
+   "size": 2904437,
+   "sha256": "4c485c7489d6648e5a719e67dc2c21014029cdc9eeedeb9b8acc44e00228e578",
+   "en": "Babil",
+   "roads": 24491,
+   "lon": 44.6475,
+   "lat": 32.5908
+  },
+  {
+   "ar": "المثنى",
+   "code": "MU",
+   "file": "MU.bin.gz",
+   "size": 1891902,
+   "sha256": "d4417ceba0844d8fbbfd50db99c1bc72dfdc77c5792f388c6b21cb3f4d982a63",
+   "en": "Muthanna",
+   "roads": 8871,
+   "lon": 45.3709,
+   "lat": 30.4247
+  },
+  {
+   "ar": "النجف",
+   "code": "NA",
+   "file": "NA.bin.gz",
+   "size": 2341970,
+   "sha256": "312b5e8e460cbc72ae4e8786fab6446afa7ceeb53bfb3a91b9a2e1abad7fbe1a",
+   "en": "Najaf",
+   "roads": 23906,
+   "lon": 43.8034,
+   "lat": 31.1166
+  },
+  {
+   "ar": "واسط",
+   "code": "WA",
+   "file": "WA.bin.gz",
+   "size": 2238005,
+   "sha256": "b5132ea145a3390f5d342b186984d65c3bc3b4e4b657f35b8fad795282014805",
+   "en": "Wasit",
+   "roads": 13985,
+   "lon": 45.6742,
+   "lat": 32.7271
+  },
+  {
+   "ar": "بغداد",
+   "code": "BG",
+   "file": "BG.bin.gz",
+   "size": 8367612,
+   "sha256": "02aed16d61a0c51368bfead7f453f10292da69c39133ac076f3e57088d7ce3ca",
+   "en": "Baghdad",
+   "roads": 90614,
+   "lon": 44.405,
+   "lat": 33.295
+  },
+  {
+   "ar": "صلاح الدين",
+   "code": "SD",
+   "file": "SD.bin.gz",
+   "size": 4468355,
+   "sha256": "d3a29e2535a32a3b3ad01c8a5d8e672847d1cde997d21c0bb77067deb38199a4",
+   "en": "Saladin",
+   "roads": 25905,
+   "lon": 43.5845,
+   "lat": 34.6583
+  },
+  {
+   "ar": "كركوك",
+   "code": "KI",
+   "file": "KI.bin.gz",
+   "size": 3635606,
+   "sha256": "47034a471d64d7febae8ad783b0fe885732100f02878686ad1d486882004be80",
+   "en": "Kirkuk",
+   "roads": 27003,
+   "lon": 44.0312,
+   "lat": 35.296
+  },
+  {
+   "ar": "دهوك",
+   "code": "DA",
+   "file": "DA.bin.gz",
+   "size": 4382279,
+   "sha256": "1cc2b18ea4f41fef97abbcedf398c06c70957ac1349de6f247b36d2d9999d39b",
+   "en": "Duhok",
+   "roads": 27622,
+   "lon": 43.1266,
+   "lat": 37.0555
+  },
+  {
+   "ar": "السليمانية",
+   "code": "SU",
+   "file": "SU.bin.gz",
+   "size": 7926900,
+   "sha256": "a52fdc7ed85b80c84486d4fedf1e5b05bc4a39fccda3c1586d14c55eae1c9567",
+   "en": "Sulaymaniyah",
+   "roads": 51676,
+   "lon": 45.3686,
+   "lat": 35.5305
+  },
+  {
+   "ar": "أربيل",
+   "code": "AR",
+   "file": "AR.bin.gz",
+   "size": 7654956,
+   "sha256": "4925e418933f88e847ae9ca77c2f45250dcd454dda54a32e4af4239f53a685d2",
+   "en": "Erbil",
+   "roads": 58677,
+   "lon": 44.4787,
+   "lat": 36.5477
+  },
+  {
+   "ar": "نينوى",
+   "code": "NI",
+   "file": "NI.bin.gz",
+   "size": 10168419,
+   "sha256": "66443bb407d4e39f8dbbef8dddf813ab144c33d64ec87c168bfbd45fd95fb4bc",
+   "en": "Nineveh",
+   "roads": 67780,
+   "lon": 42.5107,
+   "lat": 35.9953
+  },
+  {
+   "ar": "الأنبار",
+   "code": "AN",
+   "file": "AN.bin.gz",
+   "size": 5767798,
+   "sha256": "69da30bf7e85a69210b0b0b122102b97270918b1806aad389dad9df142f975cc",
+   "en": "Anbar",
+   "roads": 31607,
+   "lon": 41.5075,
+   "lat": 32.9449
+  },
+  {
+   "ar": "ديالى",
+   "code": "DI",
+   "file": "DI.bin.gz",
+   "size": 4506012,
+   "sha256": "2982c2cf9d64c3bd5fb172e78d7bc32dc33944fb6ede8a045faeb26820bfd8ac",
+   "en": "Diyala",
+   "roads": 29528,
+   "lon": 44.9312,
+   "lat": 34.1157
+  },
+  {
+   "ar": "البصرة",
+   "code": "BA",
+   "file": "BA.bin.gz",
+   "size": 5099455,
+   "sha256": "4cc1face499a90bd1fbbc4dd6f8ec14407720911704b835c03f84f1a660b07e6",
+   "en": "Basra",
+   "roads": 47454,
+   "lon": 47.3589,
+   "lat": 30.4565
+  },
+  {
+   "ar": "ميسان",
+   "code": "MA",
+   "file": "MA.bin.gz",
+   "size": 1761329,
+   "sha256": "7c465f1f44ae49bc8c90ab2451e0b391ffcbf7337230df73ae8fc136d1880e6d",
+   "en": "Maysan",
+   "roads": 12207,
+   "lon": 47.0365,
+   "lat": 31.9959
+  },
+  {
+   "ar": "حلبجة",
+   "code": "HA",
+   "file": "HA.bin.gz",
+   "size": 609621,
+   "sha256": "58067605cc20938e384fe598a6a737431728c497e0422d86c50de61e823b624a",
+   "en": "Halabja",
+   "roads": 3020,
+   "lon": 46.0318,
+   "lat": 35.2833
+  }
+ ],
+ "format": 2
+}

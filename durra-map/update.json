@@ -1,19 +1,27 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
- "file": "Durra-Map-1.6.apk",
- "sha256": "37775eab5b33520112feb8ff56cc373a0286c47d40ecd0434e815c3ad063ebe1",
- "size": 1915134,
+ "versionCode": 8,
+ "versionName": "1.7",
+ "file": "Durra-Map-1.7.apk",
+ "sha256": "f762c7ff64c2806775a7beba9b4ac92ee2813eb00158ea817a867fbbd74aa302",
+ "size": 1932112,
  "notes_ar": [
-  "الخريطة أصبحت سلسة جداً عند التصغير والتحريك، حتى مع خرائط العراق كاملة",
-  "إصلاح خطأ فتح الخريطة عند تنزيل جميع المحافظات، مع استهلاك أقل للذاكرة",
-  "خريطة أنظف عند التصغير: الأنهار والطرق الرئيسية وأسماء المدن",
-  "جميع نصوص التطبيق باللغة العربية الفصحى"
+  "إضافة اللغتين الأردية والفارسية للتطبيق وللتوجيه الصوتي",
+  "إصلاح تداخل لوحة التعليمات مع عداد السرعة والأزرار في الوضع الأفقي",
+  "زر واضح في صفحة الخرائط: «المتابعة مع خريطة مجمع الدرة فقط»"
  ],
  "notes_en": [
-  "The map is now very smooth when zooming and panning, even with all of Iraq",
-  "Fixed the map error after downloading all governorates, with lower memory use",
-  "Cleaner far-zoom map: rivers, main roads and city names",
-  "All Arabic text is now in Modern Standard Arabic"
+  "Added Urdu and Persian for the app and voice guidance",
+  "Fixed the instruction panel overlapping the speedometer and buttons in landscape",
+  "Clear button on the maps page: “Continue with the Durra compound map only”"
+ ],
+ "notes_ur": [
+  "ایپ اور صوتی رہنمائی میں اردو اور فارسی زبانیں شامل کی گئیں",
+  "افقی حالت میں ہدایات کے پینل اور رفتار میٹر و بٹنوں کا ٹکراؤ ٹھیک کیا گیا",
+  "نقشوں کے صفحے پر واضح بٹن: «صرف دُرّہ کمپلیکس کے نقشے کے ساتھ جاری رکھیں»"
+ ],
+ "notes_fa": [
+  "افزودن زبان‌های اردو و فارسی به برنامه و راهنمای صوتی",
+  "رفع هم‌پوشانی پنل دستورها با سرعت‌سنج و دکمه‌ها در حالت افقی",
+  "دکمه روشن در صفحه نقشه‌ها: «ادامه فقط با نقشه مجتمع دُرّه»"
  ]
 }
